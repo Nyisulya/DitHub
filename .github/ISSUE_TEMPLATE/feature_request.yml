@@ -1,0 +1,38 @@
+name: Feature Request
+description: Suggest a new feature or improvement for DIT students on DitHub.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that would make **DitHub** even better for Dar es Salaam Institute of Technology students? Share it below!
+  - type: dropdown
+    id: area
+    attributes:
+      label: App Area
+      options:
+        - Campus Feed & Stories
+        - Reels & Video
+        - DIT Marketplace
+        - Class Groups & Chat
+        - Profile & Dark Mode
+        - Notifications
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe Your Idea
+      description: What feature would you like to see and how would it help students?
+      placeholder: Explain your idea clearly...
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or Mockups (Optional)
+      description: Add screenshots or describe how it works in apps you like.
+    validations:
+      required: false

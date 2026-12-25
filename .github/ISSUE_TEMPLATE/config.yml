@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account Support & Appeals (Private)
+    url: https://dithub.co.tz/help.html
+    about: Need help with your DitHub account, login, or suspension appeal? Contact us privately here.
+  - name: Official DitHub Website
+    url: https://dithub.co.tz/
+    about: Visit the official DitHub website, legal policies, and download links.
+  - name: Open DitHub Web / iOS App
+    url: https://app.dithub.co.tz/
+    about: Launch DitHub directly in your browser.
